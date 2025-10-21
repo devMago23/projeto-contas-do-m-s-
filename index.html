@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pagamento</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="centraliza">
+      <img src="./img/download (1).png" alt="imagem do cofrinho">
+      <form action="#">
+        <h1><i class="bi bi-piggy-bank-fill"></i></h1>
+         <div class="central-inputs">
+            <i class="bi bi-pencil-square"></i>
+            <input type="text" id="nome-conta" placeholder="nome da conta" required>
+         </div>
+
+         <div class="central-inputs">
+            <i class="bi bi-cash-coin"></i>
+            <input type="text" id="preco-conta" placeholder="preço da conta">
+         </div>
+
+        <div class="centraliza-butoes">
+            <input type="submit" value="Mostrar" id="mostrar-preco">
+            <input type="submit" value="Limpar" id="limpar-preco">
+        </div>
+        <pre id="resp1">
+         <!-- conta de agua 
+         conta de luz -->
+        </pre>
+        <pre id="resp2">
+         <!-- 6 contas total a pagar: R$ 1350 -->
+        </pre>
+      </form>
+    </div>
+</body>
+</html>
